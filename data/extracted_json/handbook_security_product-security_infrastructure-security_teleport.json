@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/security/product-security/infrastructure-security/teleport/",
+  "title": "Teleport",
+  "text": "Teleport\nTeleport is an Access Management Platform allowing users to gain read or write access to various resources. Teleport is owned by Infrastructure Security.\nThe\ninfrastructure runbook docs\ncontain a variety of detailed topics on using and interacting with teleport.\nFor help with:\nGetting access to Teleport\n-\nopen an access request\n.\nGetting access to production resources (i.e. SSH, rails console, databases)\n- follow the runbook for\nconnecting to a database console\nor\nrails console\n.\nGeneral assistance\n-\nOpen an issue\nwith Infrastructure Security.\nLast modified December 9, 2025:\nUpdate Teleport support contact information to direct to the Infrasec team (\n2ed44af9\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

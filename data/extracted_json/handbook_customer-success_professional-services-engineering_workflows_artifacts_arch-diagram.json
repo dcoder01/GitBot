@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/customer-success/professional-services-engineering/workflows/artifacts/arch-diagram/",
+  "title": "Architecture Diagrams",
+  "text": "Architecture Diagrams\nThe following are reference architecture diagrams for various deployment methods of GitLab.\nCloud Providers\nAWS\nSee\nHigh Availability on AWS\nGCP\nSee\nGKE on GCP\nOn-prem\nSee\nGitLab Architecture Overview\nLast modified July 10, 2024:\nFix broken links and spelling (\n680a0bc8\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

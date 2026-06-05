@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/engineering/architecture/guidelines/",
+  "title": "Guidelines",
+  "text": "Guidelines\nData Lifecycle\nImportant note: The governance and enforcement of of this best practice is still a work in progress. …\nDatabase\nGitLab is a single application that relies on a single data store (terminology we use in the context …\nLast modified December 5, 2023:\nMove architecture pages in to place (\n48b1e201\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

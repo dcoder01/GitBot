@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/gitlab_steps/service-deployment/",
+  "title": "Steps Runner Deployment and Lifecycle Management for Runner Integration.",
+  "text": "Steps Runner Deployment and Lifecycle Management for Runner Integration.\nThis Blueprint is concerned with:\nThe deployment or injection of the Step Runner binary into target\nenvironments. This includes build containers for Docker, Kubernetes and\nInstance executors.\nStartup of the Step Runner gRPC service in said environments.\nAny required install-time configuration.\nService restart in the event of a crash.\nStep Runner binary upgrade for environments where the Step Runner service is long lived.\nManagement of any resources used by the Step Runner service\nLast modified August 23, 2024:\nEnsure frontmatter is consistent (\ne47101dc\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

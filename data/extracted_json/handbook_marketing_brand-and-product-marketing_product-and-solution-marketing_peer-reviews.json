@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/peer-reviews/",
+  "title": "Peer Reviews",
+  "text": "Peer Reviews\n.blank-header\n= image_tag “/images/home/icons-pattern-left.svg”, class: “image-border image-border-left”, alt: “GitLab hero border pattern left svg”\n= image_tag “/images/home/icons-pattern-right.svg”, class: “image-border image-border-right”, alt: “GitLab hero border pattern right svg”\n.header-content\n%h1 Peer Reviews\n%p Check out what people are saying\n.gitlab-content-container.margin-top50\n.content\n.content-section\n- data.proofpoints.each do |review,review_comments |\n%h4\n= review\n- review_comments.each do |pp, index|\n%li\n= succeed ‘,’ do\n%a{ href: “#{pp.quotelink}”, target: “_blank” }\n= pp.quote\n= succeed ‘,’ do\n= pp.role\n= succeed ‘,’ do\n= pp.industry\n= succeed ‘,’ do\n= pp.csize\n= pp.region\nLast modified December 18, 2023:\nReword Gitlab to GitLab (\nc4e2234f\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

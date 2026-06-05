@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/company/infrastructure-standards/realms/saas/labels-tags/",
+  "title": "GitLab.com SaaS Realm Labels and Tags",
+  "text": "GitLab.com SaaS Realm Labels and Tags\nThis handbook section defines the latest iteration of infrastructure standards for AWS and GCP across all departments and groups at GitLab.\nQuick Links\nInfrastructure Standards - Sandbox Realm Documentation\nInfrastructure Standards - Global Labels and Tags Standards\nInfrastructure Standards - Policies\nInfrastructure Standards - Tutorials\nInfrastructure Standards - Helpdesk\nQuick Reference\nWe use the\ngl_\nprefix for all labels and tags. All keys use underscores (\nsnake_case\n). All values should use hyphens (\nalpha-dash\nfor slug’d values), however underscores are allowed.\nGlobal Labels/Tags\nSee the\nlist of global labels and tags\nthat should be applied to each resource.\nRealm Labels/Tags\nThere are no labels and tags specific to this realm yet.\nLast modified October 29, 2024:\nFix broken links (\n455376ee\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

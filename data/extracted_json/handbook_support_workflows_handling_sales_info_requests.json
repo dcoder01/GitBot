@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/support/workflows/handling_sales_info_requests/",
+  "title": "Handling Sales Information Requests",
+  "text": "Handling Sales Information Requests\nHow to handle information requests from GitLab Sales team\nOverview\nUse this workflow when there’s a query about new GitLab offerings from an existing\ncustomer. It can also be used to handle situations where customers express their\nneed via a support ticket to get in contact with their account manager.\nWorkflow\nCheck the organization’s information in Zendesk to find the CSM for the customer.\nNote:\nIn Zendesk, click on the organization name under the tab at the top,\nthen scroll down and look for the\nAccount Owner\nor\nCustomer Success Manager\nfields.\nRespond to the ticket, CC-ing the CSM letting them know of the\ncustomer’s interest in new/more GitLab offerings.\nLast modified June 27, 2024:\nFix various vale errors (\n46417d02\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

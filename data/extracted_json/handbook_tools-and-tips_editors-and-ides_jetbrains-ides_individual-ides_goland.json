@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/tools-and-tips/editors-and-ides/jetbrains-ides/individual-ides/goland/",
+  "title": "GoLand",
+  "text": "GoLand\nOverview\nWebsite:\nhttps://www.jetbrains.com/go/\nBest for: Applications written primarily in Go.\nCommon JetBrains Setup and Configuration\nJetBrains IDEs are standardized, so much of the setup and configuration information applies to all IDEs, and can be found under\nCommon JetBrains Setup and Configuration\n.\nSpecific config for GoLand can be found in the sections below.\nGoLand-specific Setup and Configuration\nGoLand Settings\nThis assumes you have installed\ngo\nvia\nmise\n.\nUnder\nGo\nsection:\nGOROOT\nPress\n+\n, and add\n$HOME/.local/share/mise/installs/go/latest\nAfter you have added it, select it.\nLast modified August 15, 2025:\nUpdate configuration instructions for GoLand (\n44ed85d1\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

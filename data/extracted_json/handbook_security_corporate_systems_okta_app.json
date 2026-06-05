@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/security/corporate/systems/okta/app/",
+  "title": "Okta Applications",
+  "text": "Okta Applications\nList of Applications\nTODO\nCreate an Application\nOkta Application Setup Guide (for System Owners)\nCreating SCIM Applications\nApplication Users\nOkta is configured with assigned groups based on team member’s department or role attributes.\nOkta Access Requests\nOkta Application Groups\nCreating SCIM Applications\nOverview This guide outlines best practices for creating SCIM applications in Okta.\nApplication Type …\nOkta App Nomenclature\nOverview Okta apps are a fundamental component of Okta. Standardized naming conventions allow for …\nOkta Application Setup Guide\nOverview All SaaS and vendor software needs to go through the vendor onboarding process and added to …\nLast modified March 12, 2026:\nAdd guide for creating SCIM applications with SWA configuration (\n9ea9e1d9\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

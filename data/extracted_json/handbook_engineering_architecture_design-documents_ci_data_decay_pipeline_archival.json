@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/ci_data_decay/pipeline_archival/",
+  "title": "Archiving pipeline data",
+  "text": "Archiving pipeline data\nThis page contains information related to upcoming products, features, and functionality.\n    It is important to note that the information presented is for informational purposes only.\n    Please do not rely on this information for purchasing or planning purposes.\n    The development, release, and timing of any products, features, or functionality may be\n    subject to change or delay and remain at the sole discretion of GitLab Inc.\nStatus\nAuthors\nCoach\nDRIs\nOwning Stage\nCreated\nongoing\nfabiopitino\nmbobin\nfabiopitino\ngrzesiek\njreporter\ncheryl.li\ndevops\nverify\n2024-05-27\nProblem to solve\nLast modified April 28, 2025:\nCleanup and reorg shortcodes (\neef3c341\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

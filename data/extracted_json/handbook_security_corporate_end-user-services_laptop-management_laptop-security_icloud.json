@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/security/corporate/end-user-services/laptop-management/laptop-security/icloud/",
+  "title": "Laptop iCloud Drive",
+  "text": "Laptop iCloud Drive\nOverview\nTo help protect company data and improve collaboration, any yellow, orange, or red data should be stored in Google Drive, GitLab issue or repository code, or in the handbook.\nDo not enable Apple iCloud Drive\n.\niCloud has the ability to store desktop and documents in iCloud. GitLab uses Google Drive for document and file storage, so please make sure this feature is disabled. This can be unchecked during installation or reconfigured later using the instructions below.\nCompany Policy - Data Classification Standard\nConfiguration Steps\nFrom your Mac, choose Apple menu\n > System Settings\n.\nClick\n(Your Name) Apple ID\nin the top left corner, then click\niCloud\n.\nUnder\nApps Using iCloud\n, click\niCloud Drive\n.\nTurn off\nDesktop & Documents Folders\nor\nSync this Mac\n.\nClick Done.\nVendor Docs\nLast modified October 3, 2025:\nMore policy reorganization (\n10563f30\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

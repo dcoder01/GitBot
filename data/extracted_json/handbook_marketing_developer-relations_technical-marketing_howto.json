@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/marketing/developer-relations/technical-marketing/howto/",
+  "title": "How Tos",
+  "text": "How Tos\nAdding CTAs to Learn@GitLab YouTube Videos\nWhy? The YoutTube GitLab channel has the Learn@GitLab playlist on it. This playlist is comprised of …\nAutogenerating comparison infographics using Figma\nWhy Automatically generating comparison infographics means that the grphic creation is data driven. …\nCreating an AWS EKS cluster for a GitLab demo\nAccount info We don’t currently have a shared AWS account for using AWS resources. For now, …\nCreating and Publishing Technical Marketing Demo Videos\nCreating and Publishing This is the SSoT for the steps to creating and publishing video demos. These …\nPublish a video on YouTube\n1. Upload a video There are two YouTube channels we use at GitLab:\nBranded: used for official …\nLast modified November 17, 2023:\nMove developer relations files in to place (\n9ef0d84e\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

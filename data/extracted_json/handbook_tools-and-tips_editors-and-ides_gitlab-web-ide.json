@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/tools-and-tips/editors-and-ides/gitlab-web-ide/",
+  "title": "GitLab Web IDE",
+  "text": "GitLab Web IDE\nWebsite:\nhttps://docs.gitlab.com/ee/user/project/web_ide/\nBest for: Editing directly from the GitLab web UI\nStrengths:\nGitLab’s official version of Visual Studio Code which can be run directly for any project or file within GitLab\nIt also offers integration with GitLab’s\nWorkspaces\nfeature.\nLast modified July 13, 2024:\nRenaming to Remote Development group with Workspace and WebIDE categories (\n5f7de70f\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

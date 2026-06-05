@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/support/workflows/sidekiq_support/",
+  "title": "Sidekiq support",
+  "text": "Sidekiq support\nHow to contact Sidekiq support.\nSidekiq support\nWith our subscription to Sidekiq, GitLab is in principle entitled to\none support request per quarter\n.\nTo get assistance with issues relating to Sidekiq:\nfile issues on\nhttps://github.com/sidekiq/sidekiq\nif you’re seeing behavior that looks like a Sidekiq bug,\nlink to that from our GitLab.com issue, and\nemail support [at] contribsys.com with a link to the Sidekiq issue.\nOf course don’t abuse the support email for configuration questions.\nLast modified January 4, 2025:\nFix incorrect or broken external links (\n55741fb9\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

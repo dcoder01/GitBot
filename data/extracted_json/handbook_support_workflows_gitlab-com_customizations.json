@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/support/workflows/gitlab-com_customizations/",
+  "title": "GitLab.com custom limits",
+  "text": "GitLab.com custom limits\nProvides a general overview of some of the limits applied exclusively to GitLab.com (SaaS)\nOverview\nInfrastructure team\nis responsible for driving the evolution of GitLab.com. They control and monitor our biggest GitLab instance.\nGitLab.com has certain customizations specific to it. These customization are  managed through the\nchef-repo\n(internal).\nLimits applied to GitLab.com\nThese limits are subject to change without prior notice.\nFor Gitaly nodes, specific limits can be found under\ndefault_attributes\n=>\nomnibus-gitlab\n=>\ngitlab_rb\n=>\ngitaly\n=>\nconcurrency\nfor the different environments:\nFor production production\nFor canary production\nFor main stage\nLast modified June 10, 2024:\nAdd vale rules and fix errors (\n61f97a04\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

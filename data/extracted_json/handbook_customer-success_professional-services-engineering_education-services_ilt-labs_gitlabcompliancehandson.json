@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/customer-success/professional-services-engineering/education-services/ilt-labs/gitlabcompliancehandson/",
+  "title": "GitLab Compliance - Hands-On Lab Overview",
+  "text": "GitLab Compliance - Hands-On Lab Overview\nThis Hands-On Guide walks you through the lab exercises in the GitLab Compliance course.\nGitLab Compliance Labs\nLab Name\nLab Link\nSeparation of Privileges\nLab Link\nScan Execution Policies\nLab Link\nRepository Control\nLab Link\nEnable and Configure License Compliance\nLab Link\nPipeline Execution Policies\nLab Link\nCompliance Center and Frameworks\nLab Link\nAudit Events\nLab Link\nCompliance Reports\nLab Link\nQuick links\nHere are some quick links that may be useful when reviewing this Hands-On Guide.\nGitLab Compliance Course Description\nSuggestions?\nIf you wish to make a change to the lab, please submit your changes via Merge Request.\nLast modified February 12, 2026:\nRenamed labs for consistency (\n117c74f8\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

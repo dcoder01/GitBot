@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/security/corporate/systems/gitlab/stg/",
+  "title": "GitLab SaaS Staging for Internal Team Members (staging.gitlab.com)",
+  "text": "GitLab SaaS Staging for Internal Team Members (staging.gitlab.com)\nAccess Process\nCreating an Account\nIf no account exists, create an\naccess request\nand assign it to your manager.\nSigning In\nSign in at\nstaging.gitlab.com\nwith your email and password. Only GitLab email addresses are allowed.\nPassword Reset\nIf you already have an account but do not know the password, use the\npassword reset form\n. This sends a reset link to your GitLab email.\nLast modified April 16, 2026:\nDocument getting access to staging env (\nf35ccdaa\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/cloud_connector/fulfillment/",
+  "title": "Cloud Connector: Fulfillment",
+  "text": "Cloud Connector: Fulfillment\nSummary\nThis directory contains ADRs for Fulfillment and Provision aspects of Cloud Connector.\nDecisions\nPROV-001: Centralize Unit Primitives configuration\nCloud Connector ADR PROV-001: Centralize Unit Primitives configuration\nContext Problems with the current Unit Primitives configuration Service abstraction The service …\nCloud Connector ADR PROV-002: Operator-Based Entitlements\nContext Problems with the Previous Entitlement Architecture Limitations and technical debt The …\nLast modified September 11, 2025:\nAdd CC Architecture back to the handbook (\na6d33c61\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

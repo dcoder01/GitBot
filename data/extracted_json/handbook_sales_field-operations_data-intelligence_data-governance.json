@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/sales/field-operations/data-intelligence/data-governance/",
+  "title": "Data Governance",
+  "text": "Data Governance\nData Intelligence and Governance Defined\nData Governance\nAt GitLab, maintaining data governance includes data definitions, policies, processes and procedures for our data. Compliance, transparency, quality are all drivers for data governance, and continue to be the focus of our team.\nData Stewardship\nData stewardship formalizes the accountability for managing the day-to-day procedures. As we implement a flexible data governance structure and aligning with\nGitLab’s mission\nthat everyone can contribute.\nInformation on Data Governance and Quality can be found on the Data Intelligence Page in the internal handbook.\nLast modified June 27, 2024:\nFix various vale errors (\n46417d02\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/organization-data-migration/cohorts/criteria_cohort_a/",
+  "title": "Cohort A: Subset of Inactive Free Users",
+  "text": "Cohort A: Subset of Inactive Free Users\nPlaceholder document, pending detailed eligibility criteria.\nAttribute\nValue\nCohort name\nSubset of Inactive Free users\nTarget size\nUp to 5,000 organizations\nVisibility\nPrivate only\nEngagement model\nNone\nPrerequisite\nCohort 0 has validated that we have a working migration process.\nExpected impact\nTiny impact on database size\nLast modified May 27, 2026:\nMove stub criteria to cohort pages (\nf3e4fe49\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

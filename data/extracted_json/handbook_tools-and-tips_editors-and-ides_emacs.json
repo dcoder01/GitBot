@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/tools-and-tips/editors-and-ides/emacs/",
+  "title": "emacs",
+  "text": "emacs\nWebsite:\nhttps://www.gnu.org/software/emacs/\nBest for: code editing in the terminal\nStrengths:\nInfinitely customizable\nBest in class plugins and extensions (many ideas start in emacs, and disseminate outwards)\norg mode\nGreat git integration (\nmagit\n)\nbuilt-in email client\nSo powerful it is almost comparable to an operating system, emacs is an extremely powerful text editor that\ncan be customized in code.\nLast modified August 2, 2023:\nFix markdown lint errors (\n78cb7eda\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

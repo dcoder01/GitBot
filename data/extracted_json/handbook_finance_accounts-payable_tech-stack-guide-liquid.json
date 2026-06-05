@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/finance/accounts-payable/tech-stack-guide-liquid/",
+  "title": "Navan Expense Tech Stack Guide",
+  "text": "Navan Expense Tech Stack Guide\nReference for how Navan Expense is implemented.\nNote:\nRefer to the\nTech Stack Index\nto browse Apps and\nTech Stack Applications\nto manage Apps.\nImplementation\nNavan Expense is an artificial intelligence expense platform that improves managing expenses while team members are on the road.\nSystem Diagrams\nTBD\nIntegrations\nNavan Expense to NetSuite\nOut of the box connector that syncs Navan Expense transaction data to NetSuite automatically.\nOkta SCIM to Navan Expense\nUser information syncs from Workday to Navan Expense via Okta SCIM integration and places users under the correct expense policies.\nKey Reports / Dashboards\nTBD\nLast modified November 7, 2023:\nremove reference to Tripactions (\n2c418be7\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

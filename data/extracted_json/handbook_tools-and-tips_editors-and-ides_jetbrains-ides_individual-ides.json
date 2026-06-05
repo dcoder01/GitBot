@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/tools-and-tips/editors-and-ides/jetbrains-ides/individual-ides/",
+  "title": "Individual IDEs",
+  "text": "Individual IDEs\nIndividual IDEs\nJetBrains offers a\nsuite of powerful integrated development environments(IDEs)\nfor all major software development platforms/ecosystems.\nUnlike other single-application editors, each supported platform/ecosystem has a separate individual IDE application.\nHere are the individual IDEs most often used at GitLab:\nGoLand\nRubyMine\nWebstorm\nLast modified April 28, 2025:\nCleanup and reorg shortcodes (\neef3c341\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

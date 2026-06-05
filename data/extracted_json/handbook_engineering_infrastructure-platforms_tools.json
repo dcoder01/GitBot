@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/engineering/infrastructure-platforms/tools/",
+  "title": "Infrastructure Platforms Tools Index",
+  "text": "Infrastructure Platforms Tools Index\nTools\nThe Platforms section builds and maintains various tools to help deploy, operate and monitor our SaaS platforms. The below table is an index to help with the discovery and organization of tools that are actively maintained:\nTool\nDescription\nTamland\nCapacity planning forecasts for GitLab.com\nStage Group Ownership Index\nIndex of stage groups and their owned objects\nStage Group Error Budgets\nObjective metrics to determine the reliability of a service\nService Maturity Model\nOverview of each service’s operating capabilities\nRunway\nGitLab’s internal Platform as a Service implementation\nRunway\nRunway is GitLab's internal Platform as a Service, which aims to enable teams to deploy and run their services quickly and safely.\nLast modified February 24, 2026:\nMove /infrastructure product and platform pages to /infrastructure-platforms (\nf2f44b0d\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

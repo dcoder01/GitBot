@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/engineering/architecture/practice/",
+  "title": "Practices",
+  "text": "Practices\nAvailability\nScalability\nSecurity Architecture Principles\nAvailability\nYour system will fail. Availability is the practice of minimizing the impact when it does. This page …\nScalability\nScalability is a strategic practice. We need\nA framework to evaluate technical scalability-related …\nLast modified April 10, 2026:\nAvailability Practices Page (\nd77be8de\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

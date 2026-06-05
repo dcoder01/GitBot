@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/security/corporate/systems/lumos/",
+  "title": "Lumos",
+  "text": "Lumos\nLumos is an Identity Governance and Administration platform. It allows GitLab to consolidate and automate access requests, just-in-time access, access reviews, license tracking, and shadow IT discovery.\nVendor Docs\nLumos Access Request Guide\nOverview You can request access to applications by creating an access request in the Lumos App …\nLumos Access Reviews Guide\nOverview Lumos is our access review platform. User access reviews are critical to ensuring GitLab …\nLast modified July 9, 2024:\nLumos Overview and Access Requests (\n9a313d1a\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

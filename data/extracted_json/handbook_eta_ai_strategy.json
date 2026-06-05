@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/eta/ai/strategy/",
+  "title": "Strategy",
+  "text": "Strategy\nHow Enterprise AI scales across GitLab: the operating model and the principles behind it.\nEnterprise AI is built on a clear operating model and a small number of durable principles. The pages below cover how the model works in practice and the reasoning behind it.\nGuiding Principles\nFive principles that guide every internal AI initiative at GitLab, and the North Star of what work looks like when they click.\nHub & Spoke & Hub\nGitLab's operating model for scaling AI across every function: one platform Hub, one ATO spoke per function, one Champion community per function.\nPrompts are Process\nWhy every AI agent is a process, and every process needs an owner.\nLast modified June 1, 2026:\nBuild out Enterprise AI handbook section (\nf3dae3e5\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

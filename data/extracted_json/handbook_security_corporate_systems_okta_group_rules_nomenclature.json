@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/security/corporate/systems/okta/group/rules_nomenclature/",
+  "title": "Okta Group Rule Nomenclature",
+  "text": "Okta Group Rule Nomenclature\nOverview\nOkta Groups Rules need to follow standardized naming conventions for better discovery, management, and auditing.\nGuide\nWhen appropriate, a group rule name should be the same as the group it manages membership to.\nSee\nOkta Group Nomenclature\nfor more information about naming syntax.\nExample:\nGroup Rule:\napp.google_worskpace.employees\nconditions:\nuser.userType==\"Employee\"\ngroups:\napp.google_workspace.employees\nWhen a group rule manages membership for multiple groups, the group rule name should descriptively and succinctly describe the group rule’s purpose.\nExample:\nGroup Rules:\nCorporate Security Department\nconditions:\nuser.department==\"Corporate Security\"\ngroups:\ndept.corporate_security\n,\ndiv.security\n,\napp.gitlab.corporate_security\nLast modified November 25, 2025:\nCreating new Okta group docs, and updating existing ones (\n378d040d\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/engineering/data-engineering/analytics/analytics-instrumentation/technical-blueprint/current-state/",
+  "title": "Current State",
+  "text": "Current State\nThe current state of the Analytics Instrumentation platform\nOverview\nThis page captures the current state of the Analytics Instrumentation platform.\nThe Current Coverage section expresses the impact of the Analytics Instrumentation team in terms of data.\nThe\nCustomer Data Participation\npage has the details on the customers that send us ServicePing and Internal Events data.\nThe\nAdoption across Teams and Categories\npage has details on coverage by teams as well as product categories.\nAdoption Across Teams and Categories\nHow good is the instrumentation coverage across teams and categories\nInternal Events Data Flows\nDocumentation of internal data flows across different deployment types\nService Ping Data Flows\nDocumentation of service ping data flows across different deployment types\nLast modified November 27, 2025:\nRemove trailing spaces (\n14d41894\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

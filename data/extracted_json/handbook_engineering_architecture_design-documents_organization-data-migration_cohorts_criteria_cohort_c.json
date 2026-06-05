@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/organization-data-migration/cohorts/criteria_cohort_c/",
+  "title": "Cohort C: Top 1000 Opt-In",
+  "text": "Cohort C: Top 1000 Opt-In\nPlaceholder document, pending detailed eligibility criteria.\nAttribute\nValue\nCohort name\nTop 1000 opt-in\nTarget size\nUp to 300 organizations\nVisibility\nPrivate only\nEngagement model\nOpt-in, guided\nPrerequisite\nFeature parity\nExpected impact\nAt least 20% decrease in WAL saturation and Database size\nLast modified May 27, 2026:\nMove stub criteria to cohort pages (\nf3e4fe49\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

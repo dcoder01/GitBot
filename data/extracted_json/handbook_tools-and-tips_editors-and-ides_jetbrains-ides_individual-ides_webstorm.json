@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/tools-and-tips/editors-and-ides/jetbrains-ides/individual-ides/webstorm/",
+  "title": "Webstorm",
+  "text": "Webstorm\nOverview\nWebsite:\nhttps://www.jetbrains.com/webstorm/\nBest for: Javascript/Typescript and node.js applications and other web technologies, which do not\nhave a backend based on Ruby/Rails or other non-JS/non-Typescript languages.\nCommon JetBrains Setup and Configuration\nJetBrains IDEs are standardized, so much of the setup and configuration information applies to all IDEs, and can be found under\nCommon JetBrains Setup and Configuration\n.\nSpecific config for WebStorm can be found in the sections below.\nWebStorm-specific Setup and Configuration\nPlaceholder for future content…\nLast modified April 7, 2025:\nFix broken links (\n0cdabc39\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

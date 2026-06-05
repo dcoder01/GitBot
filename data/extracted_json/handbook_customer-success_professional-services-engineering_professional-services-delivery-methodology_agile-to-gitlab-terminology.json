@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/customer-success/professional-services-engineering/professional-services-delivery-methodology/agile-to-gitlab-terminology/",
+  "title": "Agile to GitLab Terminology Mapping",
+  "text": "Agile to GitLab Terminology Mapping\nLearn about how Agile terms map to GitLab terms.\nThe following table and blog link show the agile to GitLab terminology mapping.\nAgile artifact\nGitLab feature\nUser story\nIssues\nTask\nTask lists\nEpic\nEpics\nPoints and estimation\nWeights\nProduct backlog\nIssue lists\nand\nprioritized labels\nSprint/iteration\nMilestones\nBurndown chart\nBurndown charts\nAgile board\nIssue boards\nBlog:\nHow to use GitLab for Agile Software Development\nLast modified January 24, 2025:\ntake 2 on adding back pre-sales methodology for PS (\n81552e73\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

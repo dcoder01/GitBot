@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/engineering/ai/ai-coding/ai_assisted_service/",
+  "title": "AI Assisted Service",
+  "text": "AI Assisted Service\nCore AI infrastructure and services supporting our features\nOverview\nThe AI-Assisted Service is a dedicated fleet of GitLab Rails application servers designed to handle AI-powered requests from external clients, including VSCode extensions, Language Server Protocol (LSP) implementations, and other IDE integrations.\nDashboards and Monitoring\nAI Assisted Metrics\n(Grafana)\nDocumentation\nDocumentation is in progress. See\nthis issue\nfor the latest status.\nService Overview (In Progress)\nLast modified May 20, 2026:\nAdd AI Assisted Dashboard (\na923a5c6\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

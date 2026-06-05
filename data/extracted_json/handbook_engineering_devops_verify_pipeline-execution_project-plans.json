@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/engineering/devops/verify/pipeline-execution/project-plans/",
+  "title": "Project Plans",
+  "text": "Project Plans\nCI Data Partitioning - Weekly Project Plan\nThe CI Data Partitioning Weekly Project Plan - Pipeline Execution Group.\nCI Primary Key Conversions - Weekly Project Plan\nWeekly Project Plan for converting the primary keys to bigint - Pipeline Execution Group.\nMerge Trains Improvements (Fast-forward support) - Weekly Project Plan\nMerge Trains Improvements (Fast-forward support) - Weekly Project Plan - Pipeline Execution Group.\nLast modified December 5, 2025:\nRemove sub-departments by flattening stages against the department (\n8ff941c7\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

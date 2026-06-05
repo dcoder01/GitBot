@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/tools-and-tips/git/",
+  "title": "git",
+  "text": "git\nYou know what\ngit\nis. 😄\nMaking sense of refs\nGet the current branch name\ngit rev-parse --abbrev-ref HEAD\nListing files\nList files from the HEAD commit\ngit diff-tree --no-commit-id --name-only -r HEAD\nList files in the current working tree\ngit diff --name-only\nList files changed from\nmaster\ngit diff --name-only master\nFinding commits\nFind the merge commit for the given commit\ncommit=$0 git rev-list $commit..HEAD --ancestry-path | grep -E $(git rev-list $commit..HEAD --first-parent | paste -s -d \\\"|\\\" -) | tail -1\nPushing commit\nPush your commits, but\nskip executing CI pipeline\ngit push -o ci.skip\nLast modified May 15, 2023:\nMigrate tools-and-tips from www-gitlab-com to handbook (\n0cb6827a\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

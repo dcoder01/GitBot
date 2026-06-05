@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/security/product-security/psirt/runbooks/cvss-calculation/",
+  "title": "CVSS Calculation",
+  "text": "CVSS Calculation\nPlease refer to the\nGitLab CVSS Calculator\nas the single-source-of-truth to determine CVSS scores on GitLab security issues.\nLast modified February 12, 2026:\nRemove aliases from frontmatter (\nf895738e\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

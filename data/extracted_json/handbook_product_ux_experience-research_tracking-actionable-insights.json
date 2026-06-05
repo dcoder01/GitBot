@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/product/ux/experience-research/tracking-actionable-insights/",
+  "title": "Tracking actionable insights",
+  "text": "Tracking actionable insights\nHow we track actionable insights derived from UX research studies.\nAt GitLab, we track\nactionable insights\nderived from UX research studies. These can be in the form of\nExploration needed\nor\nProduct change\n.\nActionable insights that are tracked will have one of the following labels:\nActionable insight::Exploration needed\nActionable insight::Product change\nThe labels are used to generate\nthis dashboard (internal only)\n, which informs us of the following:\nThe number of issues closed and the number of issues opened during this month (Velocity)\nThe volume of newly created actionable insights, by quarter\nCollectively, these data visualizations helps us understand more about incoming volume and lifespan of actionable insights.\nLast modified February 12, 2026:\nUpdate the UXR handbook pages to reflect name change - Update 157 files (\n9e1ce3d6\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

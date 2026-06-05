@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/engineering/infrastructure-platforms/production-engineering/observability/capacity_planning/",
+  "title": "Capacity Planning",
+  "text": "Capacity Planning\nWe maintain and improve the Capacity Planning process that is described\nin the Infrastructure Handbook\n. This is a controlled activity covered by SOC 2. Please see\nthis issue\nfor further details\nThe goal of this process is to predict and prevent saturation incidents on GitLab.com.\nIssues are kept in the\ncapacity planning issue tracker\n. Where an issue is needed to improve metrics to support this process, we raise an issue in the\nScalability group tracker\nwith the label of\nSaturation Metrics\n.\nPlease see the\ndocs-hub on Capacity Planning\nfor more information on the forecasting tool we develop and use.\nTriage Duties\nThe triage duties docs have been moved to the Observability team’s\ndocs-hub\n.\nLast modified July 2, 2025:\nMove capacity planning page (\n6c74dc9f\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

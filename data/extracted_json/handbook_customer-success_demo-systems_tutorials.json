@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/customer-success/demo-systems/tutorials/",
+  "title": "Demo Systems Tutorials",
+  "text": "Demo Systems Tutorials\nThe GitLab Demo Systems tutorials provide step-by-step instructions for accessing and using our infrastructure and related business processes.\nIf you have issues, please post in the\n#demo-systems\nchannel on Slack for assistance.\nGetting Started\nGetting Started\nConfiguring GitLab with group-level Kubernetes cluster\nIntegrations\nIntegrations\nCreate a Jenkins pipeline\nUsing the JIRA integration\nGetting Started Tutorials\nThe GitLab Demo Systems getting started tutorials provide step-by-step instructions for accessing and using our infrastructure and related business processes.\nIntegration Tutorials\nThe GitLab Demo Systems integration tutorials provide step-by-step instructions for using the demo systems infrastructure with 3rd party integrations and related technology infrastructure.\nLast modified August 8, 2024:\nAdd HeadingLink rule and fix errors (\n424f73d2\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/support/workflows/browserstack/",
+  "title": "BrowserStack",
+  "text": "BrowserStack\nHow to reproduce potential browser issues in other Operating Systems\nBrowserStack\nWe have access to an application called\nBrowserStack\nwhich allows you to load different browser versions on Windows/Mac/Android/iOS to reproduce potential browser issues on these Operating Systems.\nThe credentials are in 1Password.\nOnce logged in, you should navigate to the\nbrowser dashboard\nand choose your desired Operating System / browser.\nLast modified June 27, 2024:\nFix various vale errors (\n46417d02\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

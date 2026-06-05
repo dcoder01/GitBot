@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/security/customer-support-operations/gitlab/gl-support-bot/",
+  "title": "gl-support-bot",
+  "text": "gl-support-bot\nDocumentation on gl-support-bot\nUnderstanding gl-support-bot\nWhat is gl-support-bot\nFor many of our scripts and automations, we use the\ngl-support-bot\nuser to act as a team wide service account. This is to ensure our automations are not tied to a specific human user and run consistently.\nRequesting access\nWarning\nThis bot account has access to a lot of data. Unless being used in the standard methods we utilize, you should consider using an alternative source (such as service accounts).\nTo request the token, file an\nacccess request\n.\nFor the issue, the\nService Name\nis\ngl-support-bot\n.\nPlease assign the issue to Jason Colyer and Dylan Tragjasi at this time.\nLast modified May 26, 2026:\nAdding info about Duo agent for test suites (\n0df0e02d\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

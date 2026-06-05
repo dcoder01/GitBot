@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/product/ux/experience-research/tracking-research-velocity/",
+  "title": "Tracking research velocity",
+  "text": "Tracking research velocity\nHow we track research velocity.\nResearch issues that are actual research efforts/projects should have one of the following labels:\nCM scorecard\nUX solution validation\nUX problem validation\nThe labels are used to generate\nthis report\n, which is a Key Performance Indicator for the UX team. When you finish the issue, close it out and leave the label applied. You can un-assign yourself if you want. Make sure you only use this label once per research initiative.\nLast modified February 12, 2026:\nUpdate the UXR handbook pages to reflect name change - Update 157 files (\n9e1ce3d6\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

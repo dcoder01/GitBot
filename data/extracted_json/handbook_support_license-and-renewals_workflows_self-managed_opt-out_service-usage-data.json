@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/support/license-and-renewals/workflows/self-managed/opt-out_service-usage-data/",
+  "title": "Handling Opt Out of Services Usage Data request",
+  "text": "Handling Opt Out of Services Usage Data request\nHow to handle Service Usage Data opt-out request\nOverview\nThe Support team doesn’t have the ability to opt the customer out of\nServices Usage Data\nand the customer cannot opt-out of the feature without Sales team approval as mentioned in\nthe handbook\n. To handle this request, you can\nFind the Account owner on SFDC\nUse the Zendesk Macro\nSupport::Self-Managed::Super Sonics Opt Out\nand fill in the account information\nSubmit as\nSolved\nLast modified June 27, 2024:\nFix various vale errors (\n46417d02\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

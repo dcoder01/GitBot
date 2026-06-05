@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/security/product-security/security-platforms-architecture/product-security-engineering/runbooks/",
+  "title": "Product Security Engineering Runbooks",
+  "text": "Product Security Engineering Runbooks\nThis page is a list of runbooks for the Product Security Engineering team.\nHackerOne Tooling\nHackerOne Tooling Runbook This runbook is for information related to the suite of tools created to …\nProduct Security Automation Token Management\nPlease see Product Security Engineering Token Management internal handbook page\nRotate Service Account Personal Access Tokens (PATs)\nRotate Service Account Personal Access Tokens (PATs) Runbook This runbook is an approach to rotating …\nRunway guidelines\nRunway tooling guidelines This runbook is intended to help determine whether a tool is a good fit …\nTeam Member Upskilling\nTeam Member Upskilling Runbook This runbook is a collection of resources for new or existing Product …\nLast modified March 6, 2025:\nRestructuring handbook pages to reflect Security Platforms & Architecture team (\nbf49e16d\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

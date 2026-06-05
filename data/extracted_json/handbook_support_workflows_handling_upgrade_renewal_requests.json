@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/support/workflows/handling_upgrade_renewal_requests/",
+  "title": "Handling Licensing & Subscription Requests",
+  "text": "Handling Licensing & Subscription Requests\nHow to handle requests for GitLab license or subscription upgrades or renewals\nOverview\nUse this workflow when there’s a query about upgrading or renewing a GitLab\nlicense or GitLab.com subscription.\nWorkflow\nMake sure that there aren’t any other types of queries that would need the Support team’s attention\nUse the\nGeneral::Forms::Incorrect form used\nmacro to transfer the ticket\nHigh Priority Cases\nIn some cases, a renewal may be of particularly high priority and needs urgent attention (e.g. the license\nwill expire within a few days). In these cases, please:\nDetermine who the account owner is in SFDC\nPing them on Slack with the appropriate ticket number and context\nLast modified June 27, 2024:\nFix various vale errors (\n46417d02\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

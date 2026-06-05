@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/cells/impacted_features/project-transfer/",
+  "title": "Cells: Project Transfer",
+  "text": "Cells: Project Transfer\nThis document is a work-in-progress and represents a very early state of the\nCells design. Significant aspects are not documented, though we expect to add\nthem in the future. This is one possible architecture for Cells, and we intend to\ncontrast this with alternatives before deciding which approach to implement.\nThis documentation will be kept even if we decide not to implement this so that\nwe can document the reasons for not choosing this approach.\nTL;DR\n1. Definition\n2. Data flow\n3. Proposal\n4. Evaluation\n4.1. Pros\n4.2. Cons\nLast modified August 23, 2024:\nEnsure frontmatter is consistent (\ne47101dc\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

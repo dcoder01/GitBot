@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/tools-and-tips/editors-and-ides/sublime-text/",
+  "title": "Sublime Text",
+  "text": "Sublime Text\nWebsite:\nhttps://www.sublimetext.com/\nBest for: entry level developers, editing markdown.\nStrengths:\nsimple interface\ncross-platform\nmany extensions, including one for integration with GitLab (\nGitlabIntegrate\n).\npowerful visual git-client integrated (\nsublime-merge\n)\nA powerful text editor, sublime text is an excellent choice for editing plain text documents, but scales\nup to full code-editing. Installing extensions is simple.\nConfiguration\nPutting the following in Preferences.sublime-settings - User will among other things ensure that if you open the www-gitlab-com website you’re not opening the output files by accident:\n{\n\"font_size\":\n18,\n\"spell_check\":\ntrue,\n\"translate_tabs_to_spaces\":\ntrue,\n\"trim_trailing_white_space_on_save\":\ntrue,\n\"folder_exclude_patterns\":\n[\"public\"]\n}\nLast modified August 2, 2023:\nFix markdown lint errors (\n78cb7eda\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/enterprise-data/platform/snowplow/",
+  "title": "Snowplow",
+  "text": "Snowplow\nSnowplow Infrastructure Management\nSnowplow Overview\nSnowplow is an open-source event analytics platform that collects and processes behavioral event data. The platform’s architecture overview and source code are available in the\nSnowplow repository\n, which provides comprehensive documentation on its architecture and implementation.\nGitLab has managed its own Snowplow infrastructure since June 2019, when we transitioned from a third-party service to self-hosted infrastructure. From the data team’s perspective, the core event flow remained the same: events are sent through the collector and enricher, then stored in S3.\nAs of December 2024, we have upgraded to a new Snowplow environment called\naws-snowplow-prd\n. For comprehensive details on the current infrastructure, see the\nSnowplow Data Pipeline documentation\n.\nLast modified December 18, 2025:\nUpdate handbook entry to reflect latest state of Snowplow data pipeline entry (\ndfbed2fe\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/customer-success/professional-services-engineering/education-services/ilt-labs/sysadminhandsonk8s/",
+  "title": "GitLab System Administration with Kubernetes - Hands-On Lab Overview",
+  "text": "GitLab System Administration with Kubernetes - Hands-On Lab Overview\nThis Hands-On Guide walks you through the lab exercises in the GitLab System Administration course using Kubernetes.\nGitLab System Administration Lab Guides\nLab Name\nLab Link\nExploring the Admin Dashboard\nLab Link\nExploring the GitLab Instance\nLab Link\nBackup and Restore\nLab Link\nUpgrading GitLab\nLab Link\nLogging and Monitoring\nLab Link\nTroubleshooting\nLab Link\nQuick links\nHere are some quick links that may be useful when reviewing this Hands-On Guide.\nGitLab System Admin Course Description\nSuggestions?\nIf you wish to make a change to the labs, please submit your changes via Merge Request.\nLast modified October 23, 2025:\nUpdate Suggestions to be Uniform (\n0c39f0dd\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

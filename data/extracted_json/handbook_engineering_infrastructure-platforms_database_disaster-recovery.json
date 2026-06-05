@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/engineering/infrastructure-platforms/database/disaster-recovery/",
+  "title": "Database: Disaster Recovery",
+  "text": "Database: Disaster Recovery\nThis is a Controlled Document\nIn line with GitLab’s regulatory obligations, changes to\ncontrolled documents\nmust be approved or merged by a code owner. All contributions are welcome and encouraged.\nVisibility: Audit\nMoved to\nDisaster Recovery Policies for GitLab Backups\nLast modified November 19, 2025:\nAdd Audit Visibility Label to Controlled Docs (\n83614de3\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

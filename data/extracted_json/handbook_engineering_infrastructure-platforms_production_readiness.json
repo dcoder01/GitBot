@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/engineering/infrastructure-platforms/production/readiness/",
+  "title": "Production Readiness Review (Deprecated)",
+  "text": "Production Readiness Review (Deprecated)\nDeprecated page redirecting to the Production Readiness Enablement Process (PREP)\nThis page has moved\nThe\nProduction Readiness Review (PRR)\nprocess has been retired and replaced by the\nProduction Readiness Enablement Process (PREP)\n.\nPREP covers everything PRR did. Please use PREP for all new and existing production readiness work:\nPREP handbook\n:\n/handbook/engineering/infrastructure-platforms/production/prep/\nStart a PREP Assessment\n:\ngitlab.com/gitlab-org/architecture/readiness\nPREP meta project\n:\ngitlab.com/gitlab-com/gl-infra/prep/meta\nThe legacy\ngl-infra/readiness\nproject has been archived. If you have an existing workflow built around PRR, PREP is where it lives now.\nLast modified May 18, 2026:\ndocs: deprecate PRR handbook page and redirect to PREP (\nc2d1821c\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

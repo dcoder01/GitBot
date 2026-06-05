@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/security/corporate/end-user-services/laptop-management/laptop-security/touchid/",
+  "title": "Laptop Touch ID Biometrics",
+  "text": "Laptop Touch ID Biometrics\nOverview\nPlease enable Touch ID on initial setup.\nWe use WebAuthn for 2FA at GitLab. In other words, you will be prompted for your biometrics (Face ID/Touch ID/fingerprint) or a security key (YubiKey, etc.) on a regular basis when signing into Okta and various web applications.\nVendor Docs - Using Touch ID on Mac\nVendor Docs - Touch ID and Password Settings on Mac\nLast modified June 26, 2025:\nGitLab it handbook laptops page updates v2 (\nf9c0f291\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

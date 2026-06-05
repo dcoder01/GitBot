@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/engineering/ai/ai-coding/duo_context_exclusion/",
+  "title": "Duo Context Exclusion",
+  "text": "Duo Context Exclusion\nIntelligent filtering of sensitive or irrelevant code context\nOverview\nDuo Context Exclusion provides intelligent filtering capabilities to prevent sensitive information from being included in AI processing contexts. This ensures security and privacy while maintaining the effectiveness of AI-powered development tools.\nObjectives\nAllow users to identify and exclude sensitive code content (secrets, credentials, PII)\nProvide configurable exclusion rules and patterns\nMaintain security compliance across all AI features\nDocumentation\nEpic\nLast modified February 2, 2026:\nCombine Context Systems and AI Coding (\n96cbbb33\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

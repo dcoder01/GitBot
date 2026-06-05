@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/customer-success/professional-services-engineering/engagement-mgmt/sow-processing/",
+  "title": "Professional Services Engagement Management - SOW Creation",
+  "text": "Professional Services Engagement Management - SOW Creation\nDescribes the workflows for processing different types of SOWs.\nSOW Creation\n⚠️ This page is under construction\nWe use the SOW generator that is part of the\nServices Calculator project\nto create SOWs.  See that project’s\nREADME\nfor additional information on how to generate an SOW.\nLast modified May 30, 2024:\nRemove cs folder markdownlint exclusion and fix errors (\nae98fa0e\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

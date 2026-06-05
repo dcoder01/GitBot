@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/engineering/infrastructure-platforms/production-engineering/foundations/",
+  "title": "Production Engineering Foundations Team",
+  "text": "Production Engineering Foundations Team\nBuild and evolve the networking infrastructure that powers GitLab SaaS while maintaining the stability of select core platform services\nSee\nNetworking & Incident Management\nfor topics related to cloud networking such as Cloudflare, rate limiting, and DNS.\nSee\nRunway\nfor topics related to Fleet Management such as Kubernetes workloads, Chef, and ArgoCD.\nLast modified January 22, 2026:\nMove Runway team page to infrastructure-platforms/gitlab-delivery (\nf6a0ea65\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

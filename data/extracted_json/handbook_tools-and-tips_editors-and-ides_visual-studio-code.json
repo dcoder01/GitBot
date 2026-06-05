@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/tools-and-tips/editors-and-ides/visual-studio-code/",
+  "title": "Visual Studio Code (VS Code)",
+  "text": "Visual Studio Code (VS Code)\nWebsite:\nhttps://code.visualstudio.com/\nBest for: code editing, GitLab integration\nStrengths:\nExtremely popular\nVast number of extensions, including an\nofficial GitLab extension\nLanguage server protocol (LSP) was designed for vscode\nA powerful editor, suitable for all kinds of editing, with a shallow learning curve. The LSP system was\ndesigned for vscode, so vscode has excellent support for this transformational technology.\nLast modified August 2, 2023:\nFix markdown lint errors (\n78cb7eda\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

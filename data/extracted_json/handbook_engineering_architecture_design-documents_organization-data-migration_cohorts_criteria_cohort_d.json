@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/organization-data-migration/cohorts/criteria_cohort_d/",
+  "title": "Cohort D: Active Long Tail Opt-In",
+  "text": "Cohort D: Active Long Tail Opt-In\nPlaceholder document, pending detailed eligibility criteria.\nAttribute\nValue\nCohort name\nActive long tail opt-in\nTarget size\nApproximately 10,000 organizations\nVisibility\nPrivate only\nEngagement model\nOpt-in, self-service\nPrerequisite\nFeature parity\nExpected impact\nAt least 10% decrease in WAL saturation and Database size\nLast modified May 27, 2026:\nMove stub criteria to cohort pages (\nf3e4fe49\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

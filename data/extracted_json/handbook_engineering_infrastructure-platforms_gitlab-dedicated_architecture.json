@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/engineering/infrastructure-platforms/gitlab-dedicated/architecture/",
+  "title": "GitLab Dedicated Architecture",
+  "text": "GitLab Dedicated Architecture\nArchitecture\nThe architecture of GitLab Dedicated is maintained in\nGitLab Dedicated Architecture\nDocuments\nFrom Dedicated to Cells: a Technical Analysis\nFrom Dedicated to Cells: A Technical Analysis\nIntroduction This document is intended to be a high-level summary describing how the existing GitLab …\nLast modified February 2, 2026:\nUpdate links and images for GitLab Dedicated team move (\n17234a9f\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

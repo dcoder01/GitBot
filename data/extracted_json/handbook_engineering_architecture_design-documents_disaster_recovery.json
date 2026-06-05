@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/disaster_recovery/",
+  "title": "Disaster Recovery",
+  "text": "Disaster Recovery\nThis page contains information related to upcoming products, features, and functionality.\n    It is important to note that the information presented is for informational purposes only.\n    Please do not rely on this information for purchasing or planning purposes.\n    The development, release, and timing of any products, features, or functionality may be\n    subject to change or delay and remain at the sole discretion of GitLab Inc.\nStatus\nAuthors\nCoach\nDRIs\nOwning Stage\nCreated\nimplemented\njarv\n2024-01-29\nThe design doc has been implemented. For the current state of Disaster Recovery\nand what we have implemented see:\nDisaster Recovery Policies\n.\nBackup Policies\nLast modified October 24, 2025:\nRemoves the DR design document in favor of our DR policy (\n06c983ff\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

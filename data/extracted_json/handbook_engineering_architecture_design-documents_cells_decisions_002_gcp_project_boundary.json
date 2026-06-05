@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/cells/decisions/002_gcp_project_boundary/",
+  "title": "Cells ADR 002: One GCP Project per Cell",
+  "text": "Cells ADR 002: One GCP Project per Cell\nContext\nWe discussed whether we should have each Cell in its own GCP project or have all Cells in one GCP project in\nthis issue\n.\nDecision\nIt was unanimously decided that we should have one GCP project per Cell. Doing so gives us better isolation between Cells, compatibility with current Dedicated tooling, less likelihood of running into per-project quotas, and easier change rollouts (we can roll out changes per-project).\nThere is no limit to how many projects we can create.\nConsequences\nThis decision means that inter-Cell networking becomes slightly less straightforward. However, it is not clear at this point if it’s actually needed, and it’s\nbeing discussed\nAlternatives\nThe choices discussed above are really the only two possible outcomes.\nLast modified August 23, 2024:\nEnsure frontmatter is consistent (\ne47101dc\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

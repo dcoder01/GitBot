@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/security/corporate/end-user-services/laptop-management/laptop-wipe/",
+  "title": "Laptop Wipe (Factory Reset) Process",
+  "text": "Laptop Wipe (Factory Reset) Process\nOverview\nLaptop wipes must be performed via\nscheduling an appointment\nwith an IT analyst to wipe the machine and re-install the base operating system, and remove any and all software and configurations that were supplied by GitLab.\nLaptops must be wiped with\nJamf\nfor macOS, and\nFleet\nfor Linux. Using these tools ensures a clean disk wipe is performed and GitLab can retain evidence of the disk wipe.\nUnder no circumstance should you perform your own disk wipe\nunless you are doing so at the request of IT to troubleshoot a technical problem with the laptop. If GitLab discovers that a device has not been wiped according to policy, GitLab may act to enforce a remote wipe without notice.\nSchedule a Wipe\nClick here to find a time that suits you.\nLast modified April 16, 2026:\nUpdating to new round robin scheduling link hosted by Reclaim (\nebf5e69c\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

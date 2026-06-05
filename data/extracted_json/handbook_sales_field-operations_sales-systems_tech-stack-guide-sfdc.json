@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/sales/field-operations/sales-systems/tech-stack-guide-sfdc/",
+  "title": "Salesforce Tech Stack Guide",
+  "text": "Salesforce Tech Stack Guide\nReference for how Salesforce is implemented.\nSalesforce Tech Stack Guide\nNote:\nRefer to the\nTech Stack Index\nto browse Apps and\nTech Stack Applications\nto manage Apps.\nImplementation\nSalesforce consists of several modules and installed\npackages\n.\nSystem Diagrams\nTBD\nData Model\nTBD\nIntegrations\nZuora to Salesforce\nZuora Data to Salesforce via Zuora CPQ\nGo-To-Market Production SaaS Environments\nGo-To-Market Integrated Environments\nKey Reports / Dashboards\nTBD\nLast modified January 23, 2025:\nMove images to static folder and update lint checker (\n9d8a33dc\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

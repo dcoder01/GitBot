@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/business-technology/tech-stack/",
+  "title": "Business Technology - Tech Stack Details",
+  "text": "Business Technology - Tech Stack Details\nA list of tools and applications used internally at GitLab and how to access them.\nThis is a listing of the applications we use at GitLab. If you’re looking for the technology used to deliver GitLab.com, please visit the\nProduction Architecture page\n.\nTech stack related processes\nUpdate tech stack information\nPlease visit our\nTech Stack main page\nfor instructions on how to request updates to the Tech Stack information.\nRequest Access\nIf you need to request access for any of the following tools, please refer to and follow the\nAccess Request process\n.\nTech Stack Applications\nLast modified January 23, 2026:\nMove infrastructure/production to infrastructure-platforms (\n6a8ad9a7\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

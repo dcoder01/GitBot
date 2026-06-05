@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/cloud_connector/authentication/",
+  "title": "Cloud Connector: Authentication",
+  "text": "Cloud Connector: Authentication\nSummary\nThis directory contains ADRs for Cloud Connector Authentication.\nIt covers architectural decisions and proposed changes aligned with the team’s technical vision.\nArchitecture\nThe current Cloud Connector Architecture is documented on the\narchitecture page\n.\nDecisions\nAUTH-001: Use load balancer as single entry point\nCloud Connector ADR AUTH-001: Load balancer as single entry point\nOwnership cloud.gitlab.com endpoint is owned by the Runway Team.\nContext The original iteration of …\nCloud Connector architecture\nThis page covers the general architecture of Cloud Connector in its most recent state. Past and …\nLast modified September 11, 2025:\nAdd CC Architecture back to the handbook (\na6d33c61\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

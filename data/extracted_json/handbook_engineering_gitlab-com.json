@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/engineering/gitlab-com/",
+  "title": "Policies related to GitLab.com",
+  "text": "Policies related to GitLab.com\nThe handbook pages nested under “policies” directory are\ncontrolled documents\n, and follow a specific set of requirements to satisfy various regulatory obligations.\nAvoid nesting non-controlled documentation at this location.\nBackups of GitLab.com\nThis policy specifies requirements for backups of GitLab.com\nDisaster Recovery of GitLab.com\nThis policy specifies requirements for Disaster Recovery of GitLab.com\nGitLab Teleport Access Policy\nPurpose To ensure an audited access to our terminal/CLI tools like Database Access and Rails …\nMonitoring of GitLab.com\nThis policy specifies requirements for monitoring of GitLab.com\nLast modified June 18, 2024:\nAdd relative links rule (\ncd96f133\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

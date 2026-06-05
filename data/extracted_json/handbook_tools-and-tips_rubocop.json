@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/tools-and-tips/rubocop/",
+  "title": "RuboCop",
+  "text": "RuboCop\nRuboCop\nis used for running static code analysis on your\nRuby\ncode.\n“Magic” one-liners\nRuboCop-ing a set of files\nYou can combine the tips about listing files on the\nGit page\nwith RuboCop.\nTo RuboCop the current commit -\ngit diff-tree --no-commit-id --name-only -r HEAD --diff-filter AMT | xargs bundle exec rubocop\nTo RuboCop the working tree changes -\ngit diff --name-only --diff-filter AMT | xargs bundle exec rubocop\nTo RuboCop all of the changes from the branch -\ngit diff --name-only master --diff-filter AMT | xargs bundle exec rubocop\nLast modified July 18, 2023:\nFix a broken link in Gitlab handbook (\n33be8b51\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/support/support-pods/git-and-gitaly/",
+  "title": "Git and Gitaly Support Pod",
+  "text": "Git and Gitaly Support Pod\nFor all things Git, Gitaly, Gitlay Cluster, and Praefect related.\nPurpose\nFor all things Git, Gitaly, Gitlay Cluster, and Praefect related.\nCurrent objectives\nCollaborate on tickets related to Git and Gitaly\nShare knowledge on the complex systems\nImprove the troubleshooting documentation for Gitaly\nSupport Pod members\nLead:\nJessie Lee\n(\n@jessie\n)\nKaitlyn Chappell\n(\n@kchappell\n)\nGerardo Gutierrez\n(\n@gerardo\n)\nEmily Chang\n(\n@emchang\n)\nKatrin Leinweber\n(\n@katrinleinweber\n)\nChris Kaburu\n(\n@ckaburu\n)\nRocky Mongare\n(\n@rmongare\n)\nAndrew Conrad\n(\n@a.conrad\n)\nNathaniel Rosario\n(\n@nrosario\n)\nCollaboration channels\nSlack channel:\n#spt_pod_git\nEpic -\nhttps://gitlab.com/groups/gitlab-com/support/-/epics/145\nLast modified August 15, 2024:\nMove individual Support Pod READMEs into handbook (\naa56756e\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

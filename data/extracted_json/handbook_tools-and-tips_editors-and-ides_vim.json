@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/tools-and-tips/editors-and-ides/vim/",
+  "title": "vim",
+  "text": "vim\nWebsite:\nhttps://www.vim.org/\nBest for: code editing in the terminal\nStrengths:\nExtremely configurable\nKeyboard orientated\nEfficient modal editing\nPlugins for all code editing tasks\nGreat git integration (\nfugitive\n)\nSpell-check built-in by default\nAn extremely powerful advanced editor, with a steep learning curve. While many users swear by this program,\nit can be a challenge to get used to modal editing (or to unlearn it when you have).\nLast modified August 2, 2023:\nFix markdown lint errors (\n78cb7eda\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/marketing/marketing-operations/marketo/tech-stack-guide-marketo/",
+  "title": "Marketo Tech Stack Guide",
+  "text": "Marketo Tech Stack Guide\nReference for how Marketo is implemented.\nNote:\nRefer to the\nTech Stack Index\nto browse Apps and\nTech Stack Applications\nto manage Apps.\nIntegrations\nTo see the different systems that are connected to Marketo, please visit the\nMarketo System Infrastructure Mapping FigJam\n.\nData Model\nMarketo is a flat database that utilizes Email Address as the unique ID. The\nPerson\nObject is the main object.\nKey Reports / Dashboards\nLast modified May 30, 2024:\nFix marketing folder markdownlint errors (\n70541d81\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

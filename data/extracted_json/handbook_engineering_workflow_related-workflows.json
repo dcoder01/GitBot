@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/engineering/workflow/related-workflows/",
+  "title": "Related Engineering Workflows",
+  "text": "Related Engineering Workflows\nAt GitLab we have a number of engineering processes that we use on a daily basis.\nAt GitLab we have a number of engineering processes that we use on a daily basis.\nThe diagram below shows how these processes interact with one another. Links to each process are available below the image.\nLinks\nFeature Change Lock (FCL)\nProduction Change Lock (PCL)\nError budgets\nCapacity planning\nStrategic Priority Codes\nWorking groups\nInfraDev\nCross Functional Prioritization\nIncident Review\nProduction readiness reviews\nDeployment Processes\nGitLab.com Operational Processes\nLast modified March 2, 2026:\ndocs: consolidate engineering workflow pages (\n90fb9145\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

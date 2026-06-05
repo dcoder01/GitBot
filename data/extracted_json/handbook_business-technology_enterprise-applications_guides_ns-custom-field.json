@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/business-technology/enterprise-applications/guides/ns-custom-field/",
+  "title": "NS Custom Field guide",
+  "text": "NS Custom Field guide\nNS Custom Field guide\nHow to create custom fields in NetSuite\nRecording (private due to finance systems information):\nhttps://youtu.be/7QEw0-E4dTQ\nNavigate to Customization > Lists Records & Fields > Transaction Body Fields\nClick New\nSet fields\nLabel\nID\nThe id that's used when interacting through the API\nOwner\nDescription\nType\nStore Value ticked\nApplies to section, select the entities where this field will be available\nDisplay Tab (controls where the field would show in the UI)\nMain SubTab\nInsert before (pick an existing field)\nDefault access level\nView\nYou can then navigate to the entity and see if the new field is displaying\nLast modified June 27, 2024:\nFix various vale errors (\n46417d02\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

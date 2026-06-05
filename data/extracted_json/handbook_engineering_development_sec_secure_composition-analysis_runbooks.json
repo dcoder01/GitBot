@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/engineering/development/sec/secure/composition-analysis/runbooks/",
+  "title": "Composition Analysis Runbooks",
+  "text": "Composition Analysis Runbooks\nOverview\nThis page lists runbooks used by the Composition Analysis team.\nRunbooks\nPackage Metadata DB runbook\nEnable/Disable SemverDialect Errors in Sentry\nEnable Semver Dialect Errors in Sentry\nOverview This runbook provides instructions for enabling the reporting into Sentry of SemverDialect …\nLast modified September 20, 2024:\nAdd Runbooks for Composition Analysis group (\n2142b26c\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

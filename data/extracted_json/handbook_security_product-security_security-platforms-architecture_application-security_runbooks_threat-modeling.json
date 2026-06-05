@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/security/product-security/security-platforms-architecture/application-security/runbooks/threat-modeling/",
+  "title": "AppSec Threat Modeling Process",
+  "text": "AppSec Threat Modeling Process\nThis threat modeling process is tailored to GitLab features.\nFor the threat model process, consult the\nthreat model\nand\nthreat modeling how to\npages.\nLast modified May 4, 2026:\nAdd Threat Model Agent to the handbook description for threat models (\nc13cc3fe\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

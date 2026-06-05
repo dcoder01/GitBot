@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/security/corporate/systems/yubikey/",
+  "title": "Yubikey User Guide",
+  "text": "Yubikey User Guide\nA YubiKey provides two factor authentication (2FA) and cryptographic key storage capabilities that are used by Engineering, Product, and Security teams at GitLab.\nYubikey Self-Service Purchasing Guide\nYou can self-service purchase a YubiKey through our centralized ordering portal. YubiKeys cannot be purchased and expensed separately unless pre-approved by IT for countries that we do not support shipping to.\nYubikey WebAuthn 2FA User Guide\nYour YubiKey is used for two factor authentication (2FA) using the WebAuthn protocol. Several other protocols are supported by YubiKeys (OTP, U2F, etc.) however they are not used at GitLab. This guide provides a getting started to use your YubiKey for WebAuthn.\nLast modified January 7, 2025:\nFix broken yubikey image links (\nbf2cf7ae\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

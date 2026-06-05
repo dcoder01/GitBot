@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/support/license-and-renewals/workflows/self-managed/gcp_marketplace_license/",
+  "title": "GCP Marketplace license",
+  "text": "GCP Marketplace license\nGCP Marketplace ticket request\nGCP Marketplace License Overview\nCustomer can purchase\nGitLab subscription from GCP Marketplace\n. This purchase allows the customer to pay for the subscription monthly.\nEven though, the customer is paying for the subscription monthly, they signed an annual or multi-year contract with monthly payments.\nSo they cannot reduce the number of User mid-term. They can only reduce at renewal time - which would mean churn.\nThe customer purchased via GCP counted as reseller customer so they would not have access to the customer portal and there is no way to add more seats from GCP either, see\nGitLab issue 4930\n. To make change to the subscription, the customer would need to reach out to Sales team.\nExample ticket request to reduce seats\nExample ticket request to add seats\nLast modified June 27, 2024:\nFix various vale errors (\n46417d02\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

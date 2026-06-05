@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/marketing/marketing-operations/backblaze/",
+  "title": "Backblaze",
+  "text": "Backblaze\nBackblaze is high performance cloud storage tool used by digital production.\nAbout\nBackblaze B2\nis enterprise-grade, S3 compatible storage used to store and serve data.\nUse\nBackblaze is used by the digital production team to store and manage their archives of videos.\nAccess\nTo request access to Backblaze, please open an\naccess request\n. Backblaze is not a tool that provides user seats to each user. One account with one login is provided to users who need access to the UI. Please state your justification for needing access - it may or may not be denied as this tool is primarily for the digital production team due to the large amount of data they manage.\nTraining\nQuickstart Guide for Transmit and B2 Cloud Storage\nTools for Upload\nPanic Transmit (paid)\nFileZilla PRO (paid)\nCyberduck\nrclone\nLast modified July 8, 2025:\nEUS - Access Requests Update (\nb88590d3\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

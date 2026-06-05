@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/support/license-and-renewals/workflows/self-managed/how-to-handle-gitlab-dedicated-licensing/",
+  "title": "Handling GitLab Dedicated License Requests",
+  "text": "Handling GitLab Dedicated License Requests\nHow to handle GitLab Dedicated License Requests\nWorkflow for handling GitLab Dedicated Licensing\nGitLab Dedicated license provisioning follows the same process as Self Managed subscriptions including multi-year subscriptions.\nAn activation code is automatically created and sent to customer upon deal close.\nRefer to\nthis internal handbook\nfor more information.\nRequests to forward or send GitLab Dedicated activation codes\nAny requests to forward or send GitLab Dedicated licenses or activation codes should follow the same policies and workflow when\nsending licenses to a different email address\nfor Self Managed subscriptions.\nLast modified June 27, 2024:\nFix various vale errors (\n46417d02\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

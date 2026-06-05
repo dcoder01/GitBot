@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/engineering/development/sec/secure/static-analysis/runbooks/",
+  "title": "Static Analysis Runbooks",
+  "text": "Static Analysis Runbooks\nOverview\nThis page lists runbooks used by the Static Analysis team for monitoring, mitigating and responding to an incident.\nRunbooks\nHow to monitor and respond to issues with SAST Automatic Vulnerability Resolution?\nSAST analyzer deprecation and removal instructions\nHow to rollback an analyzer?\nHow to monitor and respond to issues with SAST Automatic Vulnerability Resolution?\nWhen to use this runbook? This runbook is intended to be used when there is a service degaradation …\nSAST analyzer deprecation and removal instructions\nAnalyzer Conversion Lifecycle Many of the SAST analyzers are in the process of being replaced by …\nSAST analyzer rollback to last version in production\nRolling back analyzer to previous minor or patch version This runbook provides instructions for …\nLast modified August 1, 2024:\nStatic analysis: Added runbook for analyzer rollback procedure (\na2f35928\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}

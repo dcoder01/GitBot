@@ -1,0 +1,5 @@
+{
+  "url": "https://handbook.gitlab.com/handbook/security/corporate/end-user-services/laptop-management/laptop-security/backups/",
+  "title": "Laptop Backups",
+  "text": "Laptop Backups\nOverview\nWhen backing up data team members’ laptops should use GitLab’s Google Drive.\nOur deployment is regularly tested and data at rest is encrypted by default.\nLast modified June 26, 2025:\nGitLab it handbook laptops page updates v2 (\nf9c0f291\n)\nView page source\n-\nEdit this page\n-\nplease\ncontribute\n."
+}
