@@ -323,7 +323,7 @@ def handle_query(question: str):
     st.session_state.messages.append({"role": "user", "content": question})
     st.session_state.input_key += 1
 
-    with st.spinner("Searching handbook..."):
+    with st.spinner("Searching the database..."):
         result = ask(question)
 
 
