@@ -174,7 +174,7 @@ pip install -r requirements.txt
 Create a `.env` file:
 
 ```env
-GOOGLE_API_KEY=your_key
+GEMINI_API_KEY=your_key
 ASTRA_ENDPOINT=your_endpoint
 ASTRA_TOKEN=your_token
 
